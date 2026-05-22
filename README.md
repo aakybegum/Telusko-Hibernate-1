@@ -1,17 +1,17 @@
-🧩 Hibernate ORM + PostgreSQL Learning Project
+# 🧩 HIBERNATE ORM + POSTGRESQL LEARNING PROJECT
 
 This is a beginner-friendly Java project built to understand the fundamentals of Hibernate ORM and its integration with PostgreSQL.
 
 The project demonstrates how Java objects are mapped to database tables and how data persistence works without using Spring Boot.
 
-🚀 Technologies Used
+## 🚀 TECHNOLOGIES USED
 Java
 Hibernate ORM
 Jakarta Persistence API (JPA)
 PostgreSQL
 Hibernate Configuration XML
 
-🎯 Project Purpose
+## 🎯 PROJECT PURPOSE
 
 The main goal of this project is to learn:
 
@@ -21,12 +21,12 @@ How to configure Hibernate manually (without Spring Boot)
 Session and Transaction lifecycle
 How Java objects are saved into a relational database
 
-🏗 Project Structure
+## 🏗 PROJECT STRUCTURE
 Student.java → Entity class mapped to database table
 Main.java → Application entry point (session & transaction handling)
 hibernate.cfg.xml → Hibernate configuration file
 
-⚙️ How It Works
+## ⚙️ HOW IT WORKS
 A Student object is created in Java
 Hibernate configuration is loaded
 A SessionFactory is built
@@ -36,12 +36,12 @@ The object is persisted into the database
 Transaction is committed
 Session and SessionFactory are closed
 
-📌 Notes
+## 📌 NOTES
 This project is for learning purposes
 No Spring Boot is used intentionally to understand Hibernate core concepts
 SQL queries are printed in the console for learning visibility
 
-👩‍💻 Author
+## 👩‍💻 AUTHOR
 
 Built by Begüm Akyazıcı
 Learning Java backend development & Hibernate ORM ☕
